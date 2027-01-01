@@ -1,6 +1,6 @@
 # Bioinformatics Toolkit
 
-A collection of five interactive Python utilities covering sequence alignment, protein structure prediction, solubility prediction, thermostability (Tm) prediction, and UniProt/BLAST database retrieval.
+A collection of five interactive Python utilities covering sequence alignment, protein structure prediction, solubility prediction, thermostability (Tm) prediction and database retrieval.
 
 ## Modules
 
@@ -10,7 +10,7 @@ A collection of five interactive Python utilities covering sequence alignment, p
 | ESMFold query | `esmfold_query.py` | Predict protein 3D structure with ESMFold and export PDB |
 | Solubility prediction | `solubility_prediction.py` | Batch protein solubility prediction via Novopro web tool |
 | Tm value prediction | `tm_prediction.py` | Batch protein Tm prediction via DeepStabP web tool |
-| Database fetch & call | `database_fetch_call.py` | Download UniProt databases, build BLAST DB, run BLASTP and export results |
+| Database fetch & call | `database_fetch.py` | Download UniProt databases, build BLAST DB, run BLASTP and export results |
 
 ## Requirements
 
@@ -20,7 +20,7 @@ A collection of five interactive Python utilities covering sequence alignment, p
 
 ### Per-module dependencies
 
-**BLAST+ install & call**
+**BLAST installer**
 - No third-party libraries. Uses standard library only: `shutil`, `urllib.request`, `subprocess`, `platform`, `tarfile`, `os`, `tkinter`.
 
 **ESMFold query**
@@ -38,7 +38,7 @@ A collection of five interactive Python utilities covering sequence alignment, p
 - `pandas` — merge batch CSV results and export Excel.
 - Standard library: `os`, `glob`, `tkinter`.
 
-**Database fetch & call**
+**Database fetch**
 - `rich` — pretty terminal table output.
 - `pandas` — build and export result table to Excel.
 - Standard library: `urllib.request`, `os`, `shutil`, `gzip`, `subprocess`, `tempfile`.
@@ -54,7 +54,7 @@ playwright install chromium
 
 ## Module Details
 
-### 1. BLAST+ install & call
+### 1. BLAST installer
 
 Interactive installer and runner for NCBI BLAST+ and derivatives.
 
@@ -113,7 +113,7 @@ python tm_prediction.py
 
 Requires Playwright and Microsoft Edge.
 
-### 5. Database fetch & call
+### 5. Database fetch
 
 Downloads UniProt databases, builds a local BLAST protein database, runs BLASTP, and exports annotated results.
 
